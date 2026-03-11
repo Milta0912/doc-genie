@@ -1,0 +1,6 @@
+black
+autopep8
+flask
+
+[tests]
+pytest

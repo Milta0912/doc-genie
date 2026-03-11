@@ -1,0 +1,5 @@
+black
+autopep8
+flask
+pytest
+# placeholder for local LLM model wrapper, e.g. ibm-granite
